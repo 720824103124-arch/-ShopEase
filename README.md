@@ -2,19 +2,30 @@
 
 ShopEase is a modern Flutter e-commerce application for Android.
 
+## Project Description
+
+ShopEase is a mobile e-commerce application developed using Flutter and Dart.
+
 ## Features
 
 - Product search and category filtering
 - Two-column product grid
-- Shopping cart with quantity controls and removal
+- Shopping cart with quantity controls
 - Checkout form with validation
-- Order success confirmation and order history
-- Email and password login with password visibility control
+- Order success confirmation
+- Order history
+- Login and Profile page
 - Bottom navigation for Home, Orders, Cart, and Profile
 
-## Run
+## Technologies Used
 
-```powershell
+- Flutter
+- Dart
+- Android Studio
+- Visual Studio Code
+
+## How to Run
+
+```bash
 flutter pub get
 flutter run
-```
